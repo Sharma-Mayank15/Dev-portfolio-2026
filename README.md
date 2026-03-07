@@ -1,14 +1,14 @@
-# My Portfolio Wesbite by @red1-for-hek - Overview 🚀
+# Mayank Sharma - Developer Portfolio 🚀
 
-If you are copying this code or forking this repo, please give a credit of my name :(
+Personal portfolio website showcasing my projects, skills, and experience.
+
+Original template by [@red1-for-hek](https://github.com/red1-for-hek) — credits to them for the design.
 
 ## Instructions 🛠️
 
 I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
 
-**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
-
-- [Protfolio-Preview](https://www.redoyanulhaque.me/)
+**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, CSS, JavaScript
 
 ## License
 

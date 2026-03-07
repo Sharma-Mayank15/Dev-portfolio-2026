@@ -53,6 +53,7 @@
   position: relative;
   padding: 50px;
   box-sizing: border-box;
+  overflow: hidden;
 }
 
 .what-noTouch:hover,
@@ -231,7 +232,7 @@
 
 .what-content-in {
   height: 100%;
-  overflow: hidden;
+  overflow: visible;
 }
 
 .what-content-in h5 {
@@ -259,6 +260,7 @@
   display: flex;
   gap: 5px;
   flex-wrap: wrap;
+  overflow: visible;
 }
 
 .what-tags {

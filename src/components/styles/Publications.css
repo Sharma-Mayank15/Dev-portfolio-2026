@@ -1,0 +1,294 @@
+.publications-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  height: auto;
+  margin: auto;
+  margin-bottom: 150px;
+  padding: 80px 0px;
+}
+
+.publications-container {
+  width: 85%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.publications-section h2 {
+  font-size: 70px;
+  line-height: 70px;
+  font-weight: 400;
+  text-align: center;
+  background: linear-gradient(0deg, #7f40ff, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin-top: 50px;
+  margin-bottom: 70px;
+}
+
+.publications-section h2 > span {
+  font-family: "Geist", sans-serif;
+  font-weight: 300;
+}
+
+.pub-group {
+  margin-bottom: 60px;
+}
+
+.pub-group-title {
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--accentColor);
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.pub-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Published Paper Card */
+.pub-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px 35px;
+  border: 1px solid rgba(127, 64, 255, 0.2);
+  border-radius: 16px;
+  background: rgba(127, 64, 255, 0.04);
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.pub-card:hover {
+  border-color: rgba(127, 64, 255, 0.5);
+  background: rgba(127, 64, 255, 0.08);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px rgba(127, 64, 255, 0.15);
+}
+
+.pub-card-content h4 {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0 0 8px 0;
+  color: #fff;
+}
+
+.pub-conference {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accentColor);
+  background: rgba(127, 64, 255, 0.15);
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.pub-card-content p {
+  font-size: 14px;
+  font-weight: 300;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.7);
+  margin: 0;
+}
+
+.pub-arrow {
+  font-size: 28px;
+  color: var(--accentColor);
+  flex-shrink: 0;
+  margin-left: 20px;
+  transition: transform 0.3s ease;
+}
+
+.pub-card:hover .pub-arrow {
+  transform: translate(4px, -4px);
+}
+
+/* Education Card */
+.edu-card {
+  padding: 25px 30px;
+  border: 1px solid rgba(127, 64, 255, 0.15);
+  border-radius: 14px;
+  background: rgba(127, 64, 255, 0.03);
+  transition: all 0.3s ease;
+}
+
+.edu-card:hover {
+  border-color: rgba(127, 64, 255, 0.35);
+  background: rgba(127, 64, 255, 0.06);
+}
+
+.edu-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.edu-card-top h4 {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0;
+  color: #fff;
+}
+
+.edu-grade {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accentColor);
+  background: rgba(127, 64, 255, 0.12);
+  padding: 4px 14px;
+  border-radius: 20px;
+}
+
+.edu-card h5 {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 4px 0 10px 0;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.edu-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* Achievement Card */
+.achievement-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 25px;
+  border: 1px solid rgba(127, 64, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(127, 64, 255, 0.03);
+  transition: all 0.3s ease;
+}
+
+.achievement-card:hover {
+  border-color: rgba(127, 64, 255, 0.3);
+  background: rgba(127, 64, 255, 0.06);
+}
+
+.achievement-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.achievement-card p {
+  font-size: 15px;
+  font-weight: 300;
+  margin: 0;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Certification Card */
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 25px;
+  border: 1px solid rgba(127, 64, 255, 0.12);
+  border-radius: 12px;
+  background: rgba(127, 64, 255, 0.03);
+  transition: all 0.3s ease;
+}
+
+.cert-card:hover {
+  border-color: rgba(127, 64, 255, 0.3);
+  background: rgba(127, 64, 255, 0.06);
+}
+
+.cert-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.cert-card p {
+  font-size: 15px;
+  font-weight: 300;
+  margin: 0;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .publications-section h2 {
+    font-size: 42px;
+    line-height: 45px;
+    margin-bottom: 40px;
+  }
+
+  .publications-container {
+    width: 90%;
+  }
+
+  .pub-group-title {
+    font-size: 18px;
+  }
+
+  .pub-card {
+    padding: 20px 22px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .pub-card-content h4 {
+    font-size: 18px;
+  }
+
+  .pub-arrow {
+    margin-left: 0;
+    margin-top: 12px;
+    align-self: flex-end;
+  }
+
+  .edu-card-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .edu-card-top h4 {
+    font-size: 17px;
+  }
+
+  .edu-meta {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .pub-group {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .publications-section h2 {
+    font-size: 32px;
+    line-height: 36px;
+  }
+
+  .pub-card {
+    padding: 16px 18px;
+  }
+
+  .edu-card {
+    padding: 18px 20px;
+  }
+}

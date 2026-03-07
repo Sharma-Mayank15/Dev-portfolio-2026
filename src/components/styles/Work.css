@@ -33,14 +33,14 @@
 }
 
 .work-box {
-  padding: 80px;
+  padding: 40px;
   display: flex;
   flex-direction: column;
-  width: 600px;
+  width: 500px;
   box-sizing: border-box;
   border-right: 1px solid #363636;
   flex-shrink: 0;
-  gap: 50px;
+  gap: 25px;
   justify-content: start;
 }
 

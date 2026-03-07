@@ -1,191 +1,144 @@
 export const config = {
     developer: {
-        name: "Redoyanul",
-        fullName: "Redoyanul Haque",
-        title: "AI & Full-Stack Developer",
-        description: "AI & Full-Stack Developer building intelligent systems and modern web applications. Passionate about machine learning, deep learning, and creating next-gen autonomous agents."
+        name: "Mayank",
+        fullName: "Mayank Sharma",
+        title: "Full Stack Developer",
+        description: "Full Stack Developer building scalable web & mobile platforms, intelligent backend systems, and AI-integrated applications. Passionate about React, React Native, TypeScript, Node.js, FastAPI, and delivering production-grade solutions."
     },
     social: {
-        github: "red1-for-hek",
-        email: "redoyanul1234@gmail.com",
-        location: "Bangladesh"
+        github: "Sharma-Mayank15",
+        email: "Mayankaryan309@gmail.com",
+        location: "Chandigarh, India"
     },
     about: {
         title: "About Me",
-        description: "I am a self-taught AI & Full-Stack Developer from Bangladesh. I build intelligent systems, chatbots, and modern web applications. My expertise includes Machine Learning, Deep Learning, NLP, and Full-Stack Web Development with React, Node.js, and Python. Currently building next-gen AI Agents and JARVIS-like Personal Assistants. I have a competitive programming mindset and a deep passion for automation. Code is poetry, AI is the canvas."
+        description: "Computer Science graduate and Full Stack Developer specializing in React, Node.js, FastAPI, and AI-integrated systems. Currently building a multi-role wellness platform at Ditstek Innovations using React, TypeScript, and MongoDB. Experienced in REST APIs, microservices, mobile apps (React Native), and deep learning projects. Published researcher at ICCMST 2024 and NPTEL Gold Medalist from IIT Kharagpur. Open to full-stack, AI, and research opportunities."
     },
     experiences: [
         {
-            position: "Learning Something New",
-            company: "Self-Development",
+            position: "Associate Intern - React JS",
+            company: "Ditstek Innovations",
             period: "2025 - Present",
-            location: "Bangladesh",
-            description: "Continuously exploring emerging technologies, researching advanced AI systems, and pushing the boundaries of what's possible in tech.",
+            location: "Mohali, India",
+            description: "Building Happy Whole Human, a Spain-based multi-role wellness platform using React, TypeScript, RTK Query, and MongoDB, delivering role-based dashboards (Admin, Coach, Client) with protected routing, Stripe payment integration, and dual language (EN/ES) i18n support.",
             responsibilities: [
-                "Researching cutting-edge AI and ML technologies",
-                "Experimenting with new frameworks and tools",
-                "Contributing to open-source projects",
-                "Building innovative personal projects"
+                "Developing 30+ reusable ShadCN UI components and API-driven CRUD modules",
+                "Implementing lazy queries, debounced search, and server-side pagination",
+                "Building role-based dashboards with protected routing and Stripe integration",
+                "Reducing code duplication and improving page load performance"
             ],
-            technologies: ["Research", "Innovation", "Open Source", "New Tech"]
+            technologies: ["React", "TypeScript", "RTK Query", "MongoDB", "ShadCN UI", "Stripe", "i18n"]
         },
         {
-            position: "AI Engineer",
-            company: "Freelance & Projects",
-            period: "2025",
-            location: "Bangladesh",
-            description: "Developing intelligent AI systems, chatbots, and machine learning solutions. Building next-gen conversational AI agents and JARVIS-like personal assistants.",
+            position: "AI/Backend Developer",
+            company: "GitHub Projects & Independent Research",
+            period: "2023 - Present",
+            location: "India",
+            description: "Building AI-powered applications and scalable backend systems through personal projects and independent research. Published research paper at ICCMST 2024.",
             responsibilities: [
-                "Building AI-powered chatbots and conversational agents",
-                "Developing machine learning models with TensorFlow and PyTorch",
-                "Working with LLMs and transformer architectures",
-                "Creating autonomous AI systems and automation tools"
+                "Developing AI-integrated web applications using FastAPI and OpenAI API",
+                "Building production-grade REST APIs and microservices",
+                "Designing scalable backend architectures with Docker and CI/CD",
+                "Integrating LLMs and LangChain for intelligent automation"
             ],
-            technologies: ["Python", "TensorFlow", "PyTorch", "LLMs", "NLP", "AI Agents"]
+            technologies: ["Python", "FastAPI", "OpenAI API", "LangChain", "Docker", "Node.js"]
         },
         {
-            position: "Full-Stack Developer",
-            company: "Freelance & Projects",
-            period: "2024",
-            location: "Bangladesh",
-            description: "Built complete web applications from frontend to backend. Developed responsive UIs, RESTful APIs, and database solutions for various clients and projects.",
+            position: "Computer Science Graduate",
+            company: "Chandigarh University (B.E. CSE)",
+            period: "2021 - 2025",
+            location: "Chandigarh, India",
+            description: "Bachelor of Engineering in Computer Science. Worked on academic projects and research in AI, backend development, and reinforcement learning. Published research and earned NPTEL Gold Medal.",
             responsibilities: [
-                "Developing full-stack web applications using React and Node.js",
-                "Building RESTful APIs and integrating databases",
-                "Creating responsive and interactive user interfaces",
-                "Deploying and maintaining web applications"
+                "Published research paper at ICCMST 2024 on Generative Pre-Training",
+                "Achieved NPTEL Gold Medal from IIT Kharagpur for IoT expertise",
+                "Built AI-powered Traffic Signal Control using Deep RL",
+                "Completed certifications from Coursera and Infosys Springboard"
             ],
-            technologies: ["React", "Node.js", "MongoDB", "Express", "Next.js", "TypeScript"]
-        },
-        {
-            position: "Python Developer",
-            company: "Self-Taught & Projects",
-            period: "2023",
-            location: "Bangladesh",
-            description: "Dove deep into Python programming, building automation scripts, bots, and mastering the fundamentals of software development and problem-solving.",
-            responsibilities: [
-                "Learning Python programming and core concepts",
-                "Building automation scripts and Discord bots",
-                "Exploring data structures and algorithms",
-                "Participating in competitive programming"
-            ],
-            technologies: ["Python", "Automation", "Scripting", "Discord.py", "Problem Solving"]
-        },
-        {
-            position: "Graphic Designer",
-            company: "Freelance",
-            period: "2022",
-            location: "Bangladesh",
-            description: "Started my creative journey as a graphic designer, creating logos, banners, and visual content. This sparked my passion for technology and digital creation.",
-            responsibilities: [
-                "Designing logos and brand identity materials",
-                "Creating social media graphics and banners",
-                "Working with clients on creative projects",
-                "Learning design principles and visual aesthetics"
-            ],
-            technologies: ["Photoshop", "Illustrator", "Canva", "Figma", "Visual Design"]
-        },
-        {
-            position: "Microsoft Office",
-            company: "Begin Learning",
-            period: "2021",
-            location: "Bangladesh",
-            description: "Started my journey into the digital world by learning Microsoft Office tools. This foundational step introduced me to computers and sparked my curiosity for technology.",
-            responsibilities: [
-                "Learning Microsoft Word, Excel, and PowerPoint",
-                "Creating documents and presentations",
-                "Understanding basic computer operations",
-                "Building foundational digital skills"
-            ],
-            technologies: ["MS Word", "MS Excel", "MS PowerPoint", "Computer Basics"]
+            technologies: ["Python", "Java", "C++", "SQL", "Data Structures", "Algorithms"]
         }
     ],
     projects: [
         {
             id: 1,
-            title: "Drishti",
-            category: "AI / LLM",
-            technologies: "Python, PyTorch, Transformers, FastAPI, React, MongoDB",
-            image: "/images/drishti.png",
-            description: "Bangladesh's first intelligent advanced AI chatbot powered by a custom Large Language Model. Features natural language understanding, contextual conversations, and multilingual support including Bengali."
+            title: "LLM Resume Screening API",
+            category: "AI / Backend",
+            technologies: "Python, FastAPI, LangChain, OpenAI API, Docker",
+            image: "/images/project-1.webp",
+            description: "Built a scalable API using FastAPI + LangChain, integrating GPT to automate smart screening with 90%+ accuracy. Ensured 99% deployment uptime with Dockerized CI/CD; integrated OpenAI API for dynamic role-based responses."
         },
         {
             id: 2,
-            title: "VoteChain",
-            category: "Blockchain",
-            technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask, Node.js",
-            image: "/images/votechain.png",
-            description: "A decentralized election system built on blockchain technology ensuring transparent, tamper-proof, and verifiable voting. Features smart contracts for vote integrity and real-time result tracking."
+            title: "Order Processing System",
+            category: "Full Stack / Backend",
+            technologies: "JavaScript, Node.js, Express.js, MySQL, Docker",
+            image: "/images/project-2.webp",
+            description: "Built and deployed a complete RESTful API system for managing orders, supporting frontend dashboards via modular JSON data. Containerized backend with Docker + CI/CD, reducing setup and enabling seamless integration with frontend clients."
         },
         {
             id: 3,
-            title: "EIE - Earthquake Impact Estimator",
-            category: "IoT / Hardware",
-            technologies: "Arduino, C++, IoT Sensors, Python, ML, React",
-            image: "/images/eie.png",
-            description: "A practical circuit-based IoT system utilizing Arduino to predict earthquakes before they strike. Integrates hardware sensors for real-time seismic detection and impact estimation."
+            title: "IntelliTraffic DRL",
+            category: "AI / ML",
+            technologies: "Python, Keras, SUMO, TraCI, DQN",
+            image: "/images/project-3.webp",
+            description: "Developed a DQN-based traffic controller with frontend data output for visualizing real-time wait time reductions of 35%. Improved RL model convergence by 28% through custom reward tuning; results piped to dashboards for agile iteration."
         },
         {
             id: 4,
-            title: "GameKroy",
+            title: "Happy Whole Human",
             category: "Full Stack",
-            technologies: "React, Node.js, MongoDB, Express, Stripe, TailwindCSS",
-            image: "/images/gamekroy.png",
-            description: "A full-featured e-commerce platform for gaming products. Includes user authentication, product catalog, shopping cart, secure payments, order tracking, and admin dashboard."
-        },
-        {
-            id: 5,
-            title: "RedxChess",
-            category: "AI / Game Engine",
-            technologies: "Python, C++, Neural Networks, Bitboards, UCI Protocol",
-            image: "/images/redxchess.png",
-            description: "A high-performance chess engine rated 3640 ELO. Features advanced search algorithms, neural network evaluation, and optimized bitboard representation for lightning-fast move generation."
-        },
-        {
-            id: 6,
-            title: "Floodhub",
-            category: "AI / ML",
-            technologies: "Python, TensorFlow, Pandas, React, FastAPI, GIS",
-            image: "/images/floodhub.png",
-            description: "A flood prediction model specifically designed for Bangladesh's river systems. Analyzes weather patterns, water levels, and historical data to provide accurate flood forecasts and alerts."
-        },
-        {
-            id: 7,
-            title: "Phoenix",
-            category: "AI Assistant",
-            technologies: "Python, Speech Recognition, PyAutoGUI, OpenAI API, Tkinter",
-            image: "/images/phoenix.png",
-            description: "A JARVIS-inspired personal AI desktop assistant. Controls system functions, manages tasks, answers queries, automates workflows, and provides voice-activated computing experience."
-        },
-        {
-            id: 8,
-            title: "HekTools",
-            category: "Security / Android",
-            technologies: "Kotlin, Android SDK, Firebase, Python, Encryption",
-            image: "/images/hektools.png",
-            description: "An advanced Android monitoring and security research tool. Features remote device management, activity logging, and encrypted data transmission for security testing purposes."
+            technologies: "React, TypeScript, RTK Query, MongoDB, ShadCN UI, Stripe",
+            image: "/images/project-4.webp",
+            description: "Spain-based multi-role wellness platform with Admin, Coach, and Client dashboards. Built 30+ reusable components with lazy queries, debounced search, server-side pagination, Stripe payments, and EN/ES i18n support."
         }
     ],
+    education: [
+        {
+            degree: "Bachelor of Engineering in Computer Science",
+            institution: "Chandigarh University",
+            location: "Punjab, India",
+            period: "Aug 2021 – June 2025",
+            grade: ""
+        }
+    ],
+    publications: [
+        {
+            title: "Unlocking the Power of Generative Pre-Training",
+            conference: "ICCMST 2024",
+            url: "https://www.taylorfrancis.com/chapters/edit/10.1201/9781003561651-11/unlocking-power-generative-pre-training-gpt-3-based-conversational-ai-framework-ishdeep-singla-mayank-sharma-shivam-dubey-aditya-ayush-tyagi-rahul-tiwari",
+            description: "Published research paper exploring GPT-3 based conversational AI frameworks and the capabilities of generative pre-training models in modern AI systems."
+        }
+    ],
+    achievements: [
+        "Published research paper \"Unlocking the Power of Generative Pre-Training\" at ICCMST 2024",
+        "Achieved Gold Medal certification from NPTEL, IIT Kharagpur, for expertise in Internet of Things (IoT)"
+    ],
+    certifications: [
+        "Coursera: Java Application Code, Data Structures and Performance, Developing AI Applications with Python Flask",
+        "Infosys Springboard: CSS3, JavaScript, HTML"
+    ],
     contact: {
-        email: "redoyanul1234@gmail.com",
-        github: "https://github.com/red1-for-hek",
-        linkedin: "https://linkedin.com/in/red1-for-hek",
-        twitter: "https://x.com/red_1_ul",
-        facebook: "https://www.facebook.com/redoyanulhaque.hacker.official",
-        instagram: "https://www.instagram.com/red_1_ul"
+        email: "Mayankaryan309@gmail.com",
+        github: "https://github.com/Sharma-Mayank15",
+        linkedin: "https://www.linkedin.com/in/mayank-sharma15/",
+        twitter: "",
+        facebook: "",
+        instagram: "",
+        stackOverflow: "https://stackoverflow.com/users/30898109/mayank-sharma?tab=profile",
+        leetcode: "https://leetcode.com/u/Mayank_1511/"
     },
     skills: {
         develop: {
-            title: "AI DEVELOPER",
-            description: "Building intelligent systems & AI solutions",
-            details: "Developing AI agents, chatbots, and machine learning models using Python, TensorFlow, and PyTorch. Specializing in LLMs, NLP, deep learning, and autonomous systems.",
-            tools: ["Python", "TensorFlow", "PyTorch", "OpenCV", "Scikit-learn", "LLMs", "NLP", "Deep Learning", "Chatbots", "AI Agents"]
+            title: "BACKEND & AI",
+            description: "Building scalable backend systems & AI solutions",
+            details: "Developing production-grade REST APIs, microservices, and AI-integrated applications using Python, FastAPI, Node.js, and Docker. Specializing in LLMs, LangChain, CI/CD pipelines, and cloud deployment with AWS.",
+            tools: ["Python", "FastAPI", "Flask", "Node.js", "Express.js", "Java", "Spring Boot", "Docker", "CI/CD", "LangChain"]
         },
         design: {
             title: "FULL-STACK",
             description: "Modern web development & scalable applications",
-            details: "Building responsive and performant web applications using React, Next.js, Node.js, and databases. Creating seamless user experiences with modern UI/UX principles.",
-            tools: ["React", "Next.js", "Node.js", "TypeScript", "MongoDB", "PostgreSQL", "TailwindCSS", "REST APIs", "Docker", "Git"]
+            details: "Building responsive, role-based web applications using React, TypeScript, RTK Query, and ShadCN UI. Experienced with MySQL, PostgreSQL, MongoDB, and cloud platforms like AWS, Render, and Vercel.",
+            tools: ["React", "TypeScript", "JavaScript", "RTK Query", "ShadCN UI", "Bootstrap", "MySQL", "MongoDB", "PostgreSQL", "AWS"]
         }
     }
 };
